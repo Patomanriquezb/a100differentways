@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://bap8d3bkmn77p"]
+
+[ext_resource type="Texture2D" uid="uid://ly62fydp06ty" path="res://sprites/100DWFullScreen.PNG" id="1_27fn8"]
+[ext_resource type="Script" uid="uid://ce0t21byi213o" path="res://100DW.gd" id="1_nltto"]
+[ext_resource type="Texture2D" uid="uid://ffa5q8j2bqh" path="res://sprites/100DWCreature.PNG" id="2_nltto"]
+[ext_resource type="Texture2D" uid="uid://cohj0eiiwbxnh" path="res://sprites/100DWCreatureLoved.PNG" id="3_ibotj"]
+[ext_resource type="Texture2D" uid="uid://cnos36t2ic3pq" path="res://sprites/100DWNon-Interacting.PNG" id="3_n5ude"]
+[ext_resource type="Texture2D" uid="uid://cw8h5c2khmjxy" path="res://sprites/100DWCurrencyItems.PNG" id="4_y4yjw"]
+[ext_resource type="Script" uid="uid://boua533xymy03" path="res://notes_system/notes_puller.gd" id="5_7rqds"]
+[ext_resource type="StyleBox" uid="uid://up7medamake6" path="res://beaker_normal.tres" id="5_etlur"]
+[ext_resource type="Texture2D" uid="uid://c2de836ty7ruf" path="res://sprites/100DWInventoryPanel.PNG" id="5_ok7cu"]
+[ext_resource type="Texture2D" uid="uid://deyr7ddrekpb2" path="res://sprites/notes/100DWInventorySingleEmptySlot.PNG" id="6_e2l4f"]
+[ext_resource type="Script" uid="uid://cr6a0361kb4nk" path="res://notes_system/notes_inventory.gd" id="6_n5rqp"]
+[ext_resource type="Texture2D" uid="uid://cmntd53bib6ej" path="res://sprites/100DWInventoryPanelButtons.PNG" id="7_n5rqp"]
+[ext_resource type="LabelSettings" uid="uid://dxktv16lbc80v" path="res://auxLabel.tres" id="7_y4yjw"]
+[ext_resource type="Texture2D" uid="uid://cim8h0ivfjlsh" path="res://sprites/100DWGuide_HelpButton.PNG" id="8_irxef"]
+[ext_resource type="StyleBox" uid="uid://cofqia0ifr1r" path="res://beaker_hover.tres" id="13_cxd00"]
+[ext_resource type="StyleBox" uid="uid://dfc3ajftm5ljf" path="res://beaker_pressed.tres" id="14_etlur"]
+
+[node name="Ui" type="Control" unique_id=2068658817]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_nltto")
+
+[node name="bg" type="ColorRect" parent="." unique_id=841100195]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.98039216, 0.9411765, 0.98039216, 1)
+
+[node name="mockup" type="TextureRect" parent="." unique_id=1025017936]
+visible = false
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("1_27fn8")
+
+[node name="fg" type="TextureRect" parent="." unique_id=22890672]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("3_n5ude")
+
+[node name="beaker" type="TextureRect" parent="." unique_id=1586278030]
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+texture = ExtResource("4_y4yjw")
+script = ExtResource("5_7rqds")
+
+[node name="beaker_button" type="Button" parent="beaker" unique_id=1525715248]
+layout_mode = 0
+offset_left = 290.0
+offset_top = 681.0
+offset_right = 440.0
+offset_bottom = 831.0
+theme_override_styles/normal = ExtResource("5_etlur")
+theme_override_styles/pressed = ExtResource("14_etlur")
+theme_override_styles/hover = ExtResource("13_cxd00")
+
+[node name="inventory" type="TextureRect" parent="." unique_id=1115035032]
+layout_mode = 0
+offset_right = 512.0
+offset_bottom = 674.0
+texture = ExtResource("5_ok7cu")
+script = ExtResource("6_n5rqp")
+
+[node name="GridContainer" type="GridContainer" parent="inventory" unique_id=2140509395]
+layout_mode = 0
+offset_left = 57.0
+offset_top = 70.0
+offset_right = 457.0
+offset_bottom = 570.0
+columns = 3
+
+[node name="note" type="TextureButton" parent="inventory/GridContainer" unique_id=1492737347]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note2" type="TextureButton" parent="inventory/GridContainer" unique_id=7190672]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note3" type="TextureButton" parent="inventory/GridContainer" unique_id=1511490141]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note4" type="TextureButton" parent="inventory/GridContainer" unique_id=751605078]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note5" type="TextureButton" parent="inventory/GridContainer" unique_id=42588528]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note6" type="TextureButton" parent="inventory/GridContainer" unique_id=688334633]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note7" type="TextureButton" parent="inventory/GridContainer" unique_id=492953596]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note8" type="TextureButton" parent="inventory/GridContainer" unique_id=1043145107]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="note9" type="TextureButton" parent="inventory/GridContainer" unique_id=113642141]
+layout_mode = 2
+texture_normal = ExtResource("6_e2l4f")
+
+[node name="left" type="TextureButton" parent="inventory" unique_id=1199443158]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 512.0
+offset_right = 198.0
+offset_bottom = 560.0
+texture_normal = ExtResource("7_n5rqp")
+
+[node name="right" type="TextureButton" parent="inventory" unique_id=1159909077]
+layout_mode = 0
+offset_left = 312.0
+offset_top = 512.0
+offset_right = 424.0
+offset_bottom = 560.0
+texture_normal = ExtResource("7_n5rqp")
+flip_h = true
+
+[node name="Monster" type="TextureButton" parent="." unique_id=1279999262]
+layout_mode = 0
+offset_left = 1407.0
+offset_top = 444.0
+offset_right = 1919.0
+offset_bottom = 956.0
+texture_normal = ExtResource("2_nltto")
+texture_pressed = ExtResource("3_ibotj")
+
+[node name="guide" type="TextureButton" parent="." unique_id=1309024329]
+layout_mode = 0
+offset_left = 7.0
+offset_top = 649.0
+offset_right = 263.0
+offset_bottom = 905.0
+texture_normal = ExtResource("8_irxef")
+
+[node name="loveCounter" type="Label" parent="." unique_id=83484693]
+layout_mode = 0
+offset_left = 1634.0
+offset_top = 89.0
+offset_right = 1756.0
+offset_bottom = 177.0
+text = "LOVE"
+label_settings = ExtResource("7_y4yjw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="potions" type="Label" parent="." unique_id=1288827579]
+layout_mode = 0
+offset_left = 303.0
+offset_top = 704.0
+offset_right = 425.0
+offset_bottom = 792.0
+text = "POTS"
+label_settings = ExtResource("7_y4yjw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="beaker/beaker_button" to="beaker" method="_on_beaker_button_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note2" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note3" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note4" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note5" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note6" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note7" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note8" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/GridContainer/note9" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/left" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="inventory/right" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="Monster" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="guide" to="." method="_on_monster_pressed"]

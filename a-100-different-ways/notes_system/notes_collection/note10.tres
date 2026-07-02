@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dpssu4fcoxcl1"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/notes_collection/note.gd" id="1_801iu"]
+[ext_resource type="Texture2D" uid="uid://b485rwaudi3gg" path="res://sprites/notes/100DWInventorySingleNote(SSR).PNG" id="2_801iu"]
+
+[resource]
+script = ExtResource("1_801iu")
+ID = 1010
+texture = ExtResource("2_801iu")
+rarity = 4
+text = "note 10"
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

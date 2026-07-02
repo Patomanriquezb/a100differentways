@@ -1,0 +1,8 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://dxktv16lbc80v"]
+
+[resource]
+resource_name = "auxLabels"
+font_size = 32
+font_color = Color(0.80784315, 0, 0.654902, 1)
+outline_size = 6
+outline_color = Color(0.80784315, 0, 0.654902, 1)
