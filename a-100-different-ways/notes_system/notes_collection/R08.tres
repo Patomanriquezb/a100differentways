@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://btn1p7r10i6qp"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_oobil"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_cw7bb"]
+
+[resource]
+script = ExtResource("1_oobil")
+ID = 2008
+texture = ExtResource("2_cw7bb")
+rarity = 2
+text = "My shield no longer occupies my palm. Just in case the opportunity to hold your hand presents itself. I would rather die than lose that chance."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dutxlq6wjoeec"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_u3cvr"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_d82od"]
+
+[resource]
+script = ExtResource("1_u3cvr")
+ID = 1008
+texture = ExtResource("2_d82od")
+rarity = 1
+text = "No journey too perilous when the destination is you."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

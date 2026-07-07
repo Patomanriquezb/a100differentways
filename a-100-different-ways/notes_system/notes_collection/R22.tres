@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://di5j8hm7wmhux"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_jdxku"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_qjl8g"]
+
+[resource]
+script = ExtResource("1_jdxku")
+ID = 2022
+texture = ExtResource("2_qjl8g")
+rarity = 2
+text = "May I fight for you until you no longer have to fight to be loved by yourself?"
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

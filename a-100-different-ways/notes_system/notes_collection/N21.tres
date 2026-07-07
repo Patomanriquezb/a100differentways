@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://blqpjc3xsikot"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_6tqv4"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_dy8c4"]
+
+[resource]
+script = ExtResource("1_6tqv4")
+ID = 1021
+texture = ExtResource("2_dy8c4")
+rarity = 1
+text = "Please, forgive my lack of intellect. Every crevice of my brain is preoccupied with thoughts of you."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

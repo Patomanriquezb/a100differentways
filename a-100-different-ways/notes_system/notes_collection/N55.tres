@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://ca1vhitntrc4q"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_0ywsb"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_nbl3a"]
+
+[resource]
+script = ExtResource("1_0ywsb")
+ID = 1055
+texture = ExtResource("2_nbl3a")
+rarity = 1
+text = "If I only get one dance, I hope it is to the harmony of our forever intertwined hearts."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://brb02omarb2a5"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_nc3d0"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_pxwkj"]
+
+[resource]
+script = ExtResource("1_nc3d0")
+ID = 1024
+texture = ExtResource("2_pxwkj")
+rarity = 1
+text = "There you go again, spreading joy even in the ones dulled by the weight of reality."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

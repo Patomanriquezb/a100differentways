@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://0bppy87g34yv"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_yquet"]
+[ext_resource type="Texture2D" uid="uid://7uo003251sbb" path="res://sprites/notes/100DWInventorySingleNote(SR).PNG" id="2_181in"]
+
+[resource]
+script = ExtResource("1_yquet")
+ID = 3003
+texture = ExtResource("2_181in")
+rarity = 3
+text = "Maid of ClayPlease, don’t take this the wrong wayBut I melt at the sight of you.A mere mention of your name stirs internal hurricanes.And don’t even get me started on what happens when you walk my way.The world stills and crumbles as I hang on your every word in a mindless haze.Turns out, I am nothing but devotion and clay."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

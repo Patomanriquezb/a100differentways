@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://ct3o30s2gfbly"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_of8g4"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_y426o"]
+
+[resource]
+script = ExtResource("1_of8g4")
+ID = 2004
+texture = ExtResource("2_y426o")
+rarity = 2
+text = "I long to feel the curves of your lips, pressed against my skin."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

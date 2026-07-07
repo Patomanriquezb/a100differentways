@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://5nqvce6ubph"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_0wvsq"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_nurxp"]
+
+[resource]
+script = ExtResource("1_0wvsq")
+ID = 2029
+texture = ExtResource("2_nurxp")
+rarity = 2
+text = "I surrender. You have my heart, my sword, even my soul. Just as long as you promise me the privilege of your company."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

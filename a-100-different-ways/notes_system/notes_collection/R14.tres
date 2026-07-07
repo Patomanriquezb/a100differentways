@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://xytqvrw4u6bj"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_82tt6"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_k22bt"]
+
+[resource]
+script = ExtResource("1_82tt6")
+ID = 2014
+texture = ExtResource("2_k22bt")
+rarity = 2
+text = "I don’t care how the future unfolds, as long as I am granted the one where it is your hand I hold."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

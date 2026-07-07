@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://io311ylb4dg2"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_h3ov2"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_c3dmo"]
+
+[resource]
+script = ExtResource("1_h3ov2")
+ID = 1031
+texture = ExtResource("2_c3dmo")
+rarity = 1
+text = "With that iron will of yours, I doubt there is anything you cannot do."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

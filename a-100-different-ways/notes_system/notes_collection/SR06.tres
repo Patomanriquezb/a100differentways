@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://keslpdj3sbky"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_qcko3"]
+[ext_resource type="Texture2D" uid="uid://7uo003251sbb" path="res://sprites/notes/100DWInventorySingleNote(SR).PNG" id="2_6g3l0"]
+
+[resource]
+script = ExtResource("1_qcko3")
+ID = 3006
+texture = ExtResource("2_6g3l0")
+rarity = 3
+text = "Fool’s ErrandI am owed retribution. I, who once stood as the picture of dignity and elegance,Was reduced to a mumbling fool, tripping over my own shoes.Enough with this humiliation!In the name of justice and revenge,I hold your sun-kissed eyes responsible for my fall from grace.And punish you to a forever in my warm embrace."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

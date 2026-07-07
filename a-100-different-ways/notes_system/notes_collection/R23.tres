@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dojfccurymt7w"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_yohps"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_3x7vr"]
+
+[resource]
+script = ExtResource("1_yohps")
+ID = 2023
+texture = ExtResource("2_3x7vr")
+rarity = 2
+text = "My armor has failed me, your blue feathered arrow has pierced my heart. Your initials now etched into my soul. Was I brave or was I foolish to not run away?"
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

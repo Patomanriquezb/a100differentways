@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://d14aqec6jplqf"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_wpw5q"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_liaf5"]
+
+[resource]
+script = ExtResource("1_wpw5q")
+ID = 1015
+texture = ExtResource("2_liaf5")
+rarity = 1
+text = "I have gathered all this courage and strength just so I could love you in ways I didn't know were possible."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

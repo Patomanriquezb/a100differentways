@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://csd0dbvnxgi64"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_k1fg8"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_2vetb"]
+
+[resource]
+script = ExtResource("1_k1fg8")
+ID = 2011
+texture = ExtResource("2_2vetb")
+rarity = 2
+text = "Sometimes I wonder if the universe decorates itself with new stars in an effort to win a battle against your beauty."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

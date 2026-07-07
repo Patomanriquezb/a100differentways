@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dupinrv2o4nuk"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_s6rw1"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_3k0hv"]
+
+[resource]
+script = ExtResource("1_s6rw1")
+ID = 1050
+texture = ExtResource("2_3k0hv")
+rarity = 1
+text = "If there is only one thing I can do, let it be to adore you."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

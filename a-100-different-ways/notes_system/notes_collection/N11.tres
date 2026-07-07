@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dx3fepilfhpfj"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_5v2m2"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_p0wvm"]
+
+[resource]
+script = ExtResource("1_5v2m2")
+ID = 1011
+texture = ExtResource("2_p0wvm")
+rarity = 1
+text = "Watching your cheeks flush, I wonder if you would allow me a taste of that cotton candy blush."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

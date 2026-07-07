@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://d1iv4qdb4h7te"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_j2nvm"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_f1fof"]
+
+[resource]
+script = ExtResource("1_j2nvm")
+ID = 2005
+texture = ExtResource("2_f1fof")
+rarity = 2
+text = "I did not know the world was this bright until I saw it against the backdrop of your smile."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

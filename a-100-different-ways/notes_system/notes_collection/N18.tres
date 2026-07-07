@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://b2uhwhvneoa63"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_ve3pg"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_0mg7w"]
+
+[resource]
+script = ExtResource("1_ve3pg")
+ID = 1018
+texture = ExtResource("2_0mg7w")
+rarity = 1
+text = "It would be an honor to have my heart broken by your gentle touch."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

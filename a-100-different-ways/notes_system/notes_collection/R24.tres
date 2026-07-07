@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://bbyv2llctr4jg"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_wi287"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_udjeg"]
+
+[resource]
+script = ExtResource("1_wi287")
+ID = 2024
+texture = ExtResource("2_udjeg")
+rarity = 2
+text = "I never believed in romance. Not until I found myself, deep into the night, hunched over a sheet of paper, pondering whether to write about your angel eyes or your devilish charm."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://8ehmhmmaq1d8"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_5lxit"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_efp4r"]
+
+[resource]
+script = ExtResource("1_5lxit")
+ID = 2013
+texture = ExtResource("2_efp4r")
+rarity = 2
+text = "You are whisky mixed with peach tea. A special concoction brewed just for me."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

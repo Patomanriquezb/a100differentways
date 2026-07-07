@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://4uh3iqua6qq3"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_dcaq1"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_ck2d5"]
+
+[resource]
+script = ExtResource("1_dcaq1")
+ID = 1043
+texture = ExtResource("2_ck2d5")
+rarity = 1
+text = "All this strength and power. Yet, so easily brought to my knees, I crumble at your feet."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

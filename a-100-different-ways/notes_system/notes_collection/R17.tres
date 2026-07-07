@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dhwf4u2qd6nd"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_fe2rf"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_dlbk6"]
+
+[resource]
+script = ExtResource("1_fe2rf")
+ID = 2017
+texture = ExtResource("2_dlbk6")
+rarity = 2
+text = "My favourite colour is the one I see in your eyes when they look into mine."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

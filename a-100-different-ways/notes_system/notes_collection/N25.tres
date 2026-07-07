@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://bp6ijehxq5m53"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_bh24w"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_oipl0"]
+
+[resource]
+script = ExtResource("1_bh24w")
+ID = 1025
+texture = ExtResource("2_oipl0")
+rarity = 1
+text = "There is a madness in the way you see the world–as a bouquet of goodness, wonder and joy. It is in that madness you see me worthy of your smile."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

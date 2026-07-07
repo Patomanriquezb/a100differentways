@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dnb03t1mxtt3a"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_wmoal"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_733yn"]
+
+[resource]
+script = ExtResource("1_wmoal")
+ID = 1044
+texture = ExtResource("2_733yn")
+rarity = 1
+text = "There is a separate part of my brain devoted to memorizing all the things you like."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://rtliu3k74g65"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_13ka2"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_d1jkr"]
+
+[resource]
+script = ExtResource("1_13ka2")
+ID = 1058
+texture = ExtResource("2_d1jkr")
+rarity = 1
+text = "What a privilege it is to be cared for by you."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

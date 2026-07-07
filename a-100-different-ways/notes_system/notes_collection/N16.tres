@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://dub51u2siarvk"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_hjwbu"]
+[ext_resource type="Texture2D" uid="uid://bc7ihsfs8eggg" path="res://sprites/notes/100DWInventorySingleNote(N).PNG" id="2_uen24"]
+
+[resource]
+script = ExtResource("1_hjwbu")
+ID = 1016
+texture = ExtResource("2_uen24")
+rarity = 1
+text = "If I could just memorize every crease on your face, my dreams would be made that much sweeter."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

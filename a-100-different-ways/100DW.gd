@@ -19,3 +19,7 @@ func _on_monster_pressed() -> void:
 		$beaker._brew_potion()
 		love = 0
 	$loveCounter.text = str(love)
+
+
+func _on_slot_1_pressed() -> void:
+	pass # Replace with function body.

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://brewyo8x8dtsq"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_tqcwo"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_ja760"]
+
+[resource]
+script = ExtResource("1_tqcwo")
+ID = 2015
+texture = ExtResource("2_ja760")
+rarity = 2
+text = "Being by your side, I finally understand why poets spend lifetimes looking for different ways to say three simple words."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"

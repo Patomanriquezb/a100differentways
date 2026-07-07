@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Note" format=3 uid="uid://delvycgv4ux0b"]
+
+[ext_resource type="Script" uid="uid://blthr0cga4pt2" path="res://notes_system/note.gd" id="1_e45x1"]
+[ext_resource type="Texture2D" uid="uid://boj61cw11nkal" path="res://sprites/notes/100DWInventorySingleNote(R).PNG" id="2_meyuo"]
+
+[resource]
+script = ExtResource("1_e45x1")
+ID = 2030
+texture = ExtResource("2_meyuo")
+rarity = 2
+text = "Do not walk so casually through the crowds. You have no idea how many kingdoms would crumble in the hopes of strolling by your side."
+metadata/_custom_type_script = "uid://blthr0cga4pt2"
