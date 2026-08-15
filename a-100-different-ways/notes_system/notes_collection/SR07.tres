@@ -8,5 +8,17 @@ script = ExtResource("1_n4tvw")
 ID = 3007
 texture = ExtResource("2_a4cao")
 rarity = 3
-text = "The ListThey asked me what it was about you so I tried to explain as best I could.How I was bewitched by the twinkle of mischief in your eyes.Adored the way you looked down and smiled,Before saying something goofy, catching me by surprise.I compared your laugh to bells chiming in the spring breeze.Impressed by your patience and ability to calm me with such ease.Even referred to precious jewels to explain the value of your heart.Hypnotized by your affection and devotion to your craft.And then I took it all back, fearing they might fall for you too."
+title = "The List"
+text = "They asked me what it was about you so I tried to explain as best I could.
+
+How I was bewitched by the twinkle of mischief in your eyes.
+Adored the way you looked down and smiled,
+Before saying something goofy, catching me by surprise.
+
+I compared your laugh to bells chiming in the spring breeze.
+Impressed by your patience and ability to calm me with such ease.
+Even referred to precious jewels to explain the value of your heart.
+Hypnotized by your affection and devotion to your craft.
+
+And then I took it all back, fearing they might fall for you too."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

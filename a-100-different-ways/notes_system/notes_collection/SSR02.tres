@@ -8,5 +8,18 @@ script = ExtResource("1_dy5xf")
 ID = 4002
 texture = ExtResource("2_7nul0")
 rarity = 4
-text = "Woman of ScienceListen to my heart?No, my dear, I am a woman of science.Driven by logic and ruled by common sense.The heart doesn’t speak,It only beats.But sometimes, in the silence of my dreams,A strange rhythm repeats.In between the thumping and pumping in my veins,I could swear I hear whispers of your name.Listen to my heart, if I dare?What an inconceivable thought for a woman of science to bear."
+title = "Woman of Science"
+text = "Listen to my heart?
+No, my dear, I am a woman of science.
+Driven by logic and ruled by common sense.
+The heart doesn’t speak,
+It only beats.
+
+But sometimes, in the silence of my dreams,
+A strange rhythm repeats.
+In between the thumping and pumping in my veins,
+I could swear I hear whispers of your name.
+
+Listen to my heart, if I dare?
+What an inconceivable thought for a woman of science to bear."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

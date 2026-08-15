@@ -1,8 +1,11 @@
 [gd_resource type="LabelSettings" format=3 uid="uid://dxktv16lbc80v"]
 
+[ext_resource type="FontFile" uid="uid://v80sjk2jjd5y" path="res://Allura-Regular.ttf" id="1_lvxos"]
+
 [resource]
 resource_name = "auxLabels"
+font = ExtResource("1_lvxos")
 font_size = 32
 font_color = Color(0.80784315, 0, 0.654902, 1)
-outline_size = 6
+outline_size = 3
 outline_color = Color(0.80784315, 0, 0.654902, 1)

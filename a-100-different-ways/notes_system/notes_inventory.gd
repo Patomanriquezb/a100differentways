@@ -15,6 +15,9 @@ var all_notes_linear: Array[Note]
 @export var last_page: int = 0
 
 @export var unobtained_normal: Texture2D
+@export var unobtained_rare: Texture2D
+@export var unobtained_super_rare: Texture2D
+@export var unobtained_super_super_rare: Texture2D
 
 func _ready() -> void:
 	_load_resources_from_folder("res://notes_system/notes_collection/")
@@ -23,18 +26,13 @@ func _ready() -> void:
 	_load_page()
 
 func _load_resources_from_folder(folder_path: String) -> void:
-	var dir = DirAccess.open(folder_path)
-	
-	if dir:
-		dir.list_dir_begin()
-		var file_name = dir.get_next()
-		
-		while file_name != "":
-			# Ignore folders and make sure it's a .tres file
-			if not dir.current_is_dir() and file_name.ends_with(".tres"):
-				var full_path = folder_path + file_name
+	var resources = ResourceLoader.list_directory(folder_path)
+	if resources.size() > 0:	
+		for resource in resources:
+			if resource.ends_with(".tres"): 
+				var full_path = folder_path + resource
 				var res: Note = load(full_path)
-				
+					
 				if res:
 					if res.rarity == Note.Rarity.Normal:
 						notes_normal.append(res)
@@ -46,11 +44,7 @@ func _load_resources_from_folder(folder_path: String) -> void:
 						notes_superSuperRare.append(res)
 					else:
 						pass
-			
-			file_name = dir.get_next()
-		dir.list_dir_end()
-		
-		print("Dynamically loaded ", notes_normal.size()+notes_rare.size()+notes_superRare.size()+notes_superSuperRare.size(), " resources.")
+			#print("Dynamically loaded ", notes_normal.size()+notes_rare.size()+notes_superRare.size()+notes_superSuperRare.size(), " resources.")
 	else:
 		print("Failed to open directory: ", folder_path)
 
@@ -79,6 +73,7 @@ func _load_page() -> void:
 			$left.show()
 		if !$right.visible:
 			$right.show()
+	$"../currentPage".text = str(current_page+1)
 		
 func _next_page() -> void:
 	if current_page < last_page:
@@ -95,3 +90,4 @@ func _on_left_pressed() -> void:
 
 func _on_right_pressed() -> void:
 	_next_page()
+	

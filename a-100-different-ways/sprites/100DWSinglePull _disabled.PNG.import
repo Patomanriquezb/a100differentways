@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cmntd53bib6ej"
-path="res://.godot/imported/100DWInventoryPanelButtons.PNG-4c500a49e82aad442b713a58459638c1.ctex"
+uid="uid://xrr77aj126o2"
+path="res://.godot/imported/100DWSinglePull _disabled.PNG-95c2436d54bdaed85b98d8c7d171676e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/100DWInventoryPanelButtons.PNG"
-dest_files=["res://.godot/imported/100DWInventoryPanelButtons.PNG-4c500a49e82aad442b713a58459638c1.ctex"]
+source_file="res://sprites/100DWSinglePull _disabled.PNG"
+dest_files=["res://.godot/imported/100DWSinglePull _disabled.PNG-95c2436d54bdaed85b98d8c7d171676e.ctex"]
 
 [params]
 

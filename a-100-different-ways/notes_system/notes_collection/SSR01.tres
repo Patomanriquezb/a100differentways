@@ -8,5 +8,22 @@ script = ExtResource("1_knwtd")
 ID = 4001
 texture = ExtResource("2_1hbfa")
 rarity = 4
-text = "The Brave OneI have faced every horror known to men.I have fought mystical beasts beyond their ken. I have heard songs of bravery that begin with my name. I have memories of nothing but courage, glory and fame. And you.And, now, I stand before you--a coward, a liar and a fool. The stories I lived--nothing but a far-fetched ruse. I have a quiver in my step, an aching in the depths of my chest. I have my once unshakable honor put to the test, as my bravado lay in rest. I have nothing left but fears of words unsaid, letters unread. I have nothing left but fears of smiles unseen and eyes unmet. Of you. "
+title = "The Brave One"
+text = "I have faced every horror known to men.
+I have fought mystical beasts beyond their ken.
+I have heard songs of bravery that begin with my name.
+I have memories of nothing but courage, glory and fame.
+
+And you.
+
+And, now, I stand before you--a coward, a liar and a fool.
+The stories I lived--nothing but a far-fetched ruse.
+
+I have a quiver in my step, an aching in the depths of my chest.
+I have my once unshakable honor put to the test, as my bravado lay in rest.
+
+I have nothing left but fears of words unsaid, letters unread.
+I have nothing left but fears of smiles unseen and eyes unmet.
+
+Of you."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

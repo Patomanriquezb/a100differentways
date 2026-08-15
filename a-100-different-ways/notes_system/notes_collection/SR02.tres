@@ -8,5 +8,11 @@ script = ExtResource("1_8xd4u")
 ID = 3002
 texture = ExtResource("2_gcoqa")
 rarity = 3
-text = "Dishonorable Pursuits There is nothing honorable about the way I look at you.Nothing virtuous in the things I wish I could do.My dreams are such that even morality I can no longer claim.Nothing righteous about the way I wish you would say my name.Now, even looking at you feels like a crime.Nothing innocent about the way I want to make you mine."
+title = "Dishonorable Pursuits"
+text = "There is nothing honorable about the way I look at you.
+Nothing virtuous in the things I wish I could do.
+My dreams are such that even morality I can no longer claim.
+Nothing righteous about the way I wish you would say my name.
+Now, even looking at you feels like a crime.
+Nothing innocent about the way I want to make you mine."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

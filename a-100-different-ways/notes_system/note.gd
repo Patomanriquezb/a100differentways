@@ -7,7 +7,7 @@ enum Rarity { None, Normal, Rare, SuperRare, SuperSuperRare }
 @export var texture: Texture2D
 @export var rarity: Rarity = Rarity.None
 @export var title: String = ""
-@export var text: String = ""
+@export_multiline var text: String = ""
 
 var obtained:bool = false
 

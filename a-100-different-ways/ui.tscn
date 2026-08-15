@@ -4,20 +4,119 @@
 [ext_resource type="Script" uid="uid://ce0t21byi213o" path="res://100DW.gd" id="1_nltto"]
 [ext_resource type="Texture2D" uid="uid://ffa5q8j2bqh" path="res://sprites/100DWCreature.PNG" id="2_nltto"]
 [ext_resource type="Texture2D" uid="uid://cohj0eiiwbxnh" path="res://sprites/100DWCreatureLoved.PNG" id="3_ibotj"]
-[ext_resource type="Texture2D" uid="uid://cnos36t2ic3pq" path="res://sprites/100DWNon-Interacting.PNG" id="3_n5ude"]
+[ext_resource type="Texture2D" uid="uid://daib47o23fyg6" path="res://sprites/100DWNon-InteractingUPDATED.PNG" id="3_os5c7"]
 [ext_resource type="Texture2D" uid="uid://cw8h5c2khmjxy" path="res://sprites/100DWCurrencyItems.PNG" id="4_y4yjw"]
 [ext_resource type="Script" uid="uid://boua533xymy03" path="res://notes_system/notes_puller.gd" id="5_7rqds"]
 [ext_resource type="StyleBox" uid="uid://up7medamake6" path="res://beaker_normal.tres" id="5_etlur"]
 [ext_resource type="Texture2D" uid="uid://c2de836ty7ruf" path="res://sprites/100DWInventoryPanel.PNG" id="5_ok7cu"]
-[ext_resource type="Texture2D" uid="uid://deyr7ddrekpb2" path="res://sprites/notes/100DWInventorySingleEmptySlot.PNG" id="6_e2l4f"]
+[ext_resource type="Texture2D" uid="uid://ctg536uo6rx8y" path="res://sprites/100DWFivePulls_disabled.PNG" id="6_ccnxy"]
 [ext_resource type="Script" uid="uid://cr6a0361kb4nk" path="res://notes_system/notes_inventory.gd" id="6_n5rqp"]
-[ext_resource type="Texture2D" uid="uid://cmntd53bib6ej" path="res://sprites/100DWInventoryPanelButtons.PNG" id="7_n5rqp"]
-[ext_resource type="LabelSettings" uid="uid://dxktv16lbc80v" path="res://auxLabel.tres" id="7_y4yjw"]
-[ext_resource type="Texture2D" uid="uid://cim8h0ivfjlsh" path="res://sprites/100DWGuide_HelpButton.PNG" id="8_irxef"]
+[ext_resource type="LabelSettings" uid="uid://dxktv16lbc80v" path="res://numberLabel.tres" id="7_y4yjw"]
+[ext_resource type="Texture2D" uid="uid://xrr77aj126o2" path="res://sprites/100DWSinglePull _disabled.PNG" id="8_r2460"]
+[ext_resource type="Texture2D" uid="uid://bxxqhdmbpl733" path="res://sprites/100DWFivePulls.PNG" id="9_53buu"]
+[ext_resource type="Texture2D" uid="uid://cjwq7o658i2ag" path="res://sprites/100DWSinglePull.PNG" id="10_7w61g"]
+[ext_resource type="Texture2D" uid="uid://r7qy28j270kk" path="res://sprites/notes/100DWInventorySingleEmptySlot(Normal).PNG" id="11_ndy3v"]
 [ext_resource type="Script" uid="uid://5ubbmn6h6lc6" path="res://inventory_slot.gd" id="12_nvb2n"]
+[ext_resource type="Texture2D" uid="uid://cv22og0udng2r" path="res://sprites/notes/100DWInventorySingleEmptySlot(Rare).PNG" id="12_x2s2p"]
+[ext_resource type="Texture2D" uid="uid://cx50h8476ylgs" path="res://sprites/100DWInventoryArrow.PNG" id="13_b2p7n"]
 [ext_resource type="StyleBox" uid="uid://cofqia0ifr1r" path="res://beaker_hover.tres" id="13_cxd00"]
+[ext_resource type="Texture2D" uid="uid://cxcfym5nf8m6o" path="res://sprites/notes/100DWInventorySingleEmptySlot(SuperRare).PNG" id="13_v8jk5"]
+[ext_resource type="Texture2D" uid="uid://dc50r4d6jpfei" path="res://sprites/notes/100DWInventorySingleEmptySlot(SuperSuperRare).PNG" id="14_cka8k"]
 [ext_resource type="StyleBox" uid="uid://dfc3ajftm5ljf" path="res://beaker_pressed.tres" id="14_etlur"]
-[ext_resource type="Texture2D" uid="uid://dom2rtgme8564" path="res://sprites/100DWParticleEffect.PNG" id="14_os5c7"]
+[ext_resource type="Texture2D" uid="uid://bdwi48ontdrh7" path="res://sprites/100DWInventoryArrow - Pressed.PNG" id="17_sosvr"]
+[ext_resource type="Texture2D" uid="uid://ctkou0st3p3my" path="res://sprites/100DWGuide_HelpButtonUPDATED.PNG" id="17_vkygq"]
+[ext_resource type="Texture2D" uid="uid://lga668fw7lci" path="res://sprites/100DWMainScroll.PNG" id="22_ndy3v"]
+[ext_resource type="PackedScene" uid="uid://b3qice6orl2ch" path="res://gpu_particles_2d.tscn" id="22_r2460"]
+[ext_resource type="Script" uid="uid://b0nhaqca316bm" path="res://notes_reader.gd" id="22_v8jk5"]
+[ext_resource type="LabelSettings" uid="uid://bklhf4vl6xhu4" path="res://textLabel.tres" id="23_x2s2p"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sosvr"]
+load_path = "res://.godot/imported/100DWInventoryArrow.PNG-f34f39a189356151ab1eeb5665f2e4e0.ctex"
+
+[sub_resource type="Animation" id="Animation_ccnxy"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:texture_normal")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("2_nltto")]
+}
+
+[sub_resource type="Animation" id="Animation_r2460"]
+resource_name = "happy_monster"
+length = 3.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5, 1.5, 2.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, -0.2268928, 0.22689280275926285, -0.22689280275926285, 0.0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.5, 1, 1.5, 2, 2.5, 3),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.9), Vector2(1, 1), Vector2(1, 0.9), Vector2(1, 1), Vector2(1, 0.9), Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath(".:texture_normal")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [ExtResource("3_ibotj"), ExtResource("2_nltto")]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gxnlh"]
+_data = {
+&"RESET": SubResource("Animation_ccnxy"),
+&"happy_monster": SubResource("Animation_r2460")
+}
 
 [node name="Ui" type="Control" unique_id=2068658817]
 layout_mode = 3
@@ -44,11 +143,20 @@ offset_right = 1920.0
 offset_bottom = 1080.0
 texture = ExtResource("1_27fn8")
 
+[node name="guide" type="TextureButton" parent="." unique_id=1309024329]
+layout_mode = 0
+offset_left = 1246.0
+offset_top = 664.0
+offset_right = 1453.0
+offset_bottom = 884.0
+texture_normal = ExtResource("17_vkygq")
+
 [node name="fg" type="TextureRect" parent="." unique_id=22890672]
 layout_mode = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
-texture = ExtResource("3_n5ude")
+mouse_filter = 2
+texture = ExtResource("3_os5c7")
 
 [node name="beaker" type="TextureRect" parent="." unique_id=1586278030]
 layout_mode = 0
@@ -57,95 +165,130 @@ offset_bottom = 1080.0
 texture = ExtResource("4_y4yjw")
 script = ExtResource("5_7rqds")
 
-[node name="beaker_button" type="Button" parent="beaker" unique_id=1525715248]
+[node name="pull_5" type="TextureButton" parent="beaker" unique_id=1435485537]
 layout_mode = 0
-offset_left = 290.0
-offset_top = 681.0
-offset_right = 440.0
-offset_bottom = 831.0
-theme_override_styles/normal = ExtResource("5_etlur")
-theme_override_styles/pressed = ExtResource("14_etlur")
-theme_override_styles/hover = ExtResource("13_cxd00")
+offset_left = 52.0
+offset_top = 725.0
+offset_right = 241.78802
+offset_bottom = 880.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture_normal = ExtResource("9_53buu")
+texture_disabled = ExtResource("6_ccnxy")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="pull_1" type="TextureButton" parent="beaker" unique_id=1004051858]
+layout_mode = 0
+offset_left = 552.0
+offset_top = 725.0
+offset_right = 613.3861
+offset_bottom = 880.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture_normal = ExtResource("10_7w61g")
+texture_disabled = ExtResource("8_r2460")
+ignore_texture_size = true
+stretch_mode = 0
 
 [node name="inventory" type="TextureRect" parent="." unique_id=1115035032 node_paths=PackedStringArray("slots")]
 layout_mode = 0
 offset_right = 512.0
 offset_bottom = 674.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
 texture = ExtResource("5_ok7cu")
 script = ExtResource("6_n5rqp")
 slots = [NodePath("GridContainer/slot1"), NodePath("GridContainer/slot2"), NodePath("GridContainer/slot3"), NodePath("GridContainer/slot4"), NodePath("GridContainer/slot5"), NodePath("GridContainer/slot6"), NodePath("GridContainer/slot7"), NodePath("GridContainer/slot8"), NodePath("GridContainer/slot9")]
-unobtained_normal = ExtResource("6_e2l4f")
+unobtained_normal = ExtResource("11_ndy3v")
+unobtained_rare = ExtResource("12_x2s2p")
+unobtained_super_rare = ExtResource("13_v8jk5")
+unobtained_super_super_rare = ExtResource("14_cka8k")
 
 [node name="GridContainer" type="GridContainer" parent="inventory" unique_id=2140509395]
 layout_mode = 0
-offset_left = 57.0
-offset_top = 70.0
-offset_right = 457.0
-offset_bottom = 570.0
+offset_left = 74.0
+offset_top = 94.0
+offset_right = 438.0
+offset_bottom = 553.0
+theme_override_constants/h_separation = 38
+theme_override_constants/v_separation = 22
 columns = 3
 
 [node name="slot1" type="TextureButton" parent="inventory/GridContainer" unique_id=1492737347]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot2" type="TextureButton" parent="inventory/GridContainer" unique_id=7190672]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot3" type="TextureButton" parent="inventory/GridContainer" unique_id=1511490141]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot4" type="TextureButton" parent="inventory/GridContainer" unique_id=751605078]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot5" type="TextureButton" parent="inventory/GridContainer" unique_id=42588528]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot6" type="TextureButton" parent="inventory/GridContainer" unique_id=688334633]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot7" type="TextureButton" parent="inventory/GridContainer" unique_id=492953596]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot8" type="TextureButton" parent="inventory/GridContainer" unique_id=1043145107]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="slot9" type="TextureButton" parent="inventory/GridContainer" unique_id=113642141]
 layout_mode = 2
-texture_normal = ExtResource("6_e2l4f")
+texture_normal = ExtResource("11_ndy3v")
+stretch_mode = 3
 script = ExtResource("12_nvb2n")
 
 [node name="left" type="TextureButton" parent="inventory" unique_id=1199443158]
 layout_mode = 0
 offset_left = 86.0
-offset_top = 512.0
-offset_right = 198.0
-offset_bottom = 560.0
-texture_normal = ExtResource("7_n5rqp")
+offset_top = 516.0
+offset_right = 220.0
+offset_bottom = 545.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+offset_transform_enabled = true
+texture_normal = SubResource("CompressedTexture2D_sosvr")
+texture_pressed = ExtResource("17_sosvr")
+stretch_mode = 3
+flip_h = true
 
 [node name="right" type="TextureButton" parent="inventory" unique_id=1159909077]
 layout_mode = 0
-offset_left = 312.0
-offset_top = 512.0
-offset_right = 424.0
-offset_bottom = 560.0
-texture_normal = ExtResource("7_n5rqp")
-texture_pressed = ExtResource("14_os5c7")
-flip_h = true
+offset_left = 293.0
+offset_top = 516.0
+offset_right = 427.0
+offset_bottom = 545.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture_normal = ExtResource("13_b2p7n")
+texture_pressed = ExtResource("17_sosvr")
+stretch_mode = 3
 
 [node name="Monster" type="TextureButton" parent="." unique_id=1279999262]
 layout_mode = 0
@@ -153,24 +296,25 @@ offset_left = 1407.0
 offset_top = 444.0
 offset_right = 1919.0
 offset_bottom = 956.0
+pivot_offset = Vector2(256, 512)
 texture_normal = ExtResource("2_nltto")
-texture_pressed = ExtResource("3_ibotj")
+ignore_texture_size = true
+stretch_mode = 0
 
-[node name="guide" type="TextureButton" parent="." unique_id=1309024329]
-layout_mode = 0
-offset_left = 7.0
-offset_top = 649.0
-offset_right = 263.0
-offset_bottom = 905.0
-texture_normal = ExtResource("8_irxef")
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Monster" unique_id=388356905]
+libraries/ = SubResource("AnimationLibrary_gxnlh")
+speed_scale = 1.5
+
+[node name="GPUParticles2D" parent="Monster" unique_id=859330380 instance=ExtResource("22_r2460")]
+position = Vector2(261, 79)
 
 [node name="loveCounter" type="Label" parent="." unique_id=83484693]
 layout_mode = 0
 offset_left = 1634.0
-offset_top = 89.0
+offset_top = 99.0
 offset_right = 1756.0
-offset_bottom = 177.0
-text = "LOVE"
+offset_bottom = 187.0
+text = "0"
 label_settings = ExtResource("7_y4yjw")
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -178,15 +322,84 @@ vertical_alignment = 1
 [node name="potions" type="Label" parent="." unique_id=1288827579]
 layout_mode = 0
 offset_left = 303.0
-offset_top = 704.0
+offset_top = 709.0
 offset_right = 425.0
-offset_bottom = 792.0
-text = "POTS"
+offset_bottom = 797.0
+text = "0"
 label_settings = ExtResource("7_y4yjw")
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[connection signal="pressed" from="beaker/beaker_button" to="beaker" method="_on_beaker_button_pressed"]
+[node name="currentPage" type="Label" parent="." unique_id=1959574478]
+layout_mode = 0
+offset_left = 237.0
+offset_top = 519.0
+offset_right = 277.0
+offset_bottom = 564.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+text = "1"
+label_settings = ExtResource("7_y4yjw")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="readingCover" type="ColorRect" parent="." unique_id=1656682042]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.98039216, 0.61960787, 0.98039216, 0.54509807)
+script = ExtResource("22_v8jk5")
+
+[node name="parchment" type="NinePatchRect" parent="readingCover" unique_id=2081024421]
+layout_mode = 0
+offset_left = 116.0
+offset_top = 67.0
+offset_right = 1801.0
+offset_bottom = 1005.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+texture = ExtResource("22_ndy3v")
+patch_margin_left = 203
+patch_margin_top = 123
+patch_margin_right = 196
+patch_margin_bottom = 133
+
+[node name="Label" type="Label" parent="readingCover/parchment" unique_id=1476087774]
+layout_mode = 0
+offset_left = 393.0
+offset_top = 156.0
+offset_right = 1414.0
+offset_bottom = 795.0
+pivot_offset_ratio = Vector2(0.5, 0.5)
+label_settings = ExtResource("23_x2s2p")
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Button" type="Button" parent="readingCover/parchment" unique_id=1386833555]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -279.0
+offset_top = 110.0
+offset_right = -218.0
+offset_bottom = 174.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.8745098, 0.21176471, 0.8745098, 1)
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = ExtResource("5_etlur")
+theme_override_styles/pressed = ExtResource("14_etlur")
+theme_override_styles/hover = ExtResource("13_cxd00")
+text = "X"
+
+[connection signal="mouse_entered" from="beaker/pull_5" to="beaker" method="_on_pull_5_mouse_entered"]
+[connection signal="mouse_exited" from="beaker/pull_5" to="beaker" method="_on_pull_5_mouse_exited"]
+[connection signal="pressed" from="beaker/pull_5" to="beaker" method="_on_pull_5_pressed"]
+[connection signal="mouse_entered" from="beaker/pull_1" to="beaker" method="_on_pull_1_mouse_entered"]
+[connection signal="mouse_exited" from="beaker/pull_1" to="beaker" method="_on_pull_1_mouse_exited"]
+[connection signal="pressed" from="beaker/pull_1" to="beaker" method="_on_pull_1_pressed"]
 [connection signal="pressed" from="inventory/GridContainer/slot1" to="inventory/GridContainer/slot1" method="_on_pressed"]
 [connection signal="pressed" from="inventory/GridContainer/slot2" to="inventory/GridContainer/slot2" method="_on_pressed"]
 [connection signal="pressed" from="inventory/GridContainer/slot3" to="inventory/GridContainer/slot3" method="_on_pressed"]
@@ -198,4 +411,7 @@ vertical_alignment = 1
 [connection signal="pressed" from="inventory/GridContainer/slot9" to="inventory/GridContainer/slot9" method="_on_pressed"]
 [connection signal="pressed" from="inventory/left" to="inventory" method="_on_left_pressed"]
 [connection signal="pressed" from="inventory/right" to="inventory" method="_on_right_pressed"]
+[connection signal="mouse_entered" from="Monster" to="." method="_on_monster_mouse_entered"]
+[connection signal="mouse_exited" from="Monster" to="." method="_on_monster_mouse_exited"]
 [connection signal="pressed" from="Monster" to="." method="_on_monster_pressed"]
+[connection signal="pressed" from="readingCover/parchment/Button" to="readingCover" method="_on_button_pressed"]

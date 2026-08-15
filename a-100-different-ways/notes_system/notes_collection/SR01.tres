@@ -8,5 +8,11 @@ script = ExtResource("1_qc1st")
 ID = 3001
 texture = ExtResource("2_wotmm")
 rarity = 3
-text = "The Ordinary OneHow utterly ordinary must you be To bring out the poet in me.To make me venture through meadows And call upon the beaming sea.Searching for ways to transcribe Just how extraordinary you are to me."
+title = "The Ordinary One"
+text = "How utterly ordinary must you be
+To bring out the poet in me.
+To make me venture through meadows
+And call upon the beaming sea.
+Searching for ways to transcribe
+Just how extraordinary you are to me."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

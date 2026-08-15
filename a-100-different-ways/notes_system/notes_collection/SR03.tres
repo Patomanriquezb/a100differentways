@@ -8,5 +8,11 @@ script = ExtResource("1_yquet")
 ID = 3003
 texture = ExtResource("2_181in")
 rarity = 3
-text = "Maid of ClayPlease, don’t take this the wrong wayBut I melt at the sight of you.A mere mention of your name stirs internal hurricanes.And don’t even get me started on what happens when you walk my way.The world stills and crumbles as I hang on your every word in a mindless haze.Turns out, I am nothing but devotion and clay."
+title = "Maid of Clay"
+text = "Please, don’t take this the wrong way
+But I melt at the sight of you.
+A mere mention of your name stirs internal hurricanes.
+And don’t even get me started on what happens when you walk my way.
+The world stills and crumbles as I hang on your every word in a mindless haze.
+Turns out, I am nothing but devotion and clay."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

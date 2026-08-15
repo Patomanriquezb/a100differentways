@@ -8,5 +8,11 @@ script = ExtResource("1_xv6xf")
 ID = 3005
 texture = ExtResource("2_xoqj5")
 rarity = 3
-text = "Game For TwoIn a moment of weakness, I made a wish.On a stolen dandelion, blew a whispered kiss.I put a bounty on clovers with one extra leaf.Staking my heart on every possible belief.Now, all the shooting stars know your name.And Nature herself grows tired of our waiting game."
+title = "Game For Two"
+text = "In a moment of weakness, I made a wish.
+On a stolen dandelion, blew a whispered kiss.
+I put a bounty on clovers with one extra leaf.
+Staking my heart on every possible belief.
+Now, all the shooting stars know your name.
+And Nature herself grows tired of our waiting game."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

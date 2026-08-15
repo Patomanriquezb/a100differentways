@@ -8,5 +8,12 @@ script = ExtResource("1_5fqgc")
 ID = 3004
 texture = ExtResource("2_2sv55")
 rarity = 3
-text = "In This LifeIn another life, I would fight for you.I would run through fire and sail across the seven seas.In another life, you would entrust your heart only to me. I would wait, patient and steady.In another life, I would never give up on you.But in this one, I will do whatever you want me to.In this one, I will be whoever you need me to."
+title = "In This Life"
+text = "In another life, I would fight for you.
+I would run through fire and sail across the seven seas.
+In another life, you would entrust your heart only to me.
+I would wait, patient and steady.
+In another life, I would never give up on you.
+But in this one, I will do whatever you want me to.
+In this one, I will be whoever you need me to."
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

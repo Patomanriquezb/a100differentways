@@ -9,5 +9,14 @@ ID = 4003
 texture = ExtResource("2_e8muy")
 rarity = 4
 title = "Half-past-ten"
-text = "Lightning struck at half-past-ten.\\n“It’s alright,” they consoled me then.\\nI breathed and I bowed, lucky to be alive.\\nFor it never strikes the same place twice.\\nSo I dared to look up, stared straight into your eyes.\\nSurely, I was safe, having already paid the price.\\nOnce, twice, three times–lightning strikes.\\nOnce, twice, three times–a worthy enterprise.\\n“Are you alright?” They asked me then.\\n“Sir, I have died once, twice, three times since half-past-ten.”"
+text = "Lightning struck at half-past-ten.
+“It’s alright,” they consoled me then.
+I breathed and I bowed, lucky to be alive.
+For it never strikes the same place twice.
+So I dared to look up, stared straight into your eyes.
+Surely, I was safe, having already paid the price.
+Once, twice, three times–lightning strikes.
+Once, twice, three times–a worthy enterprise.
+“Are you alright?” They asked me then.
+“Sir, I have died once, twice, three times since half-past-ten.”"
 metadata/_custom_type_script = "uid://blthr0cga4pt2"

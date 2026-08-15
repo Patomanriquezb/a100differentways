@@ -1,0 +1,10 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://bklhf4vl6xhu4"]
+
+[ext_resource type="FontFile" uid="uid://bskieswowjvvi" path="res://Charm-Bold.ttf" id="1_k6d56"]
+
+[resource]
+resource_name = "auxLabels"
+font = ExtResource("1_k6d56")
+font_size = 38
+font_color = Color(0.7294118, 0.47843137, 0.54509807, 1)
+outline_color = Color(0.7294118, 0.47843137, 0.54509807, 1)
