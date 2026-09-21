@@ -118,6 +118,12 @@ _data = {
 &"happy_monster": SubResource("Animation_r2460")
 }
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_8ikrs"]
+particles_animation = true
+particles_anim_h_frames = 3
+particles_anim_v_frames = 1
+particles_anim_loop = false
+
 [node name="Ui" type="Control" unique_id=2068658817]
 layout_mode = 3
 anchors_preset = 15
@@ -144,6 +150,7 @@ offset_bottom = 1080.0
 texture = ExtResource("1_27fn8")
 
 [node name="guide" type="TextureButton" parent="." unique_id=1309024329]
+visible = false
 layout_mode = 0
 offset_left = 1246.0
 offset_top = 664.0
@@ -306,6 +313,7 @@ libraries/ = SubResource("AnimationLibrary_gxnlh")
 speed_scale = 1.5
 
 [node name="GPUParticles2D" parent="Monster" unique_id=859330380 instance=ExtResource("22_r2460")]
+material = SubResource("CanvasItemMaterial_8ikrs")
 position = Vector2(261, 79)
 
 [node name="loveCounter" type="Label" parent="." unique_id=83484693]
@@ -354,6 +362,7 @@ color = Color(0.98039216, 0.61960787, 0.98039216, 0.54509807)
 script = ExtResource("22_v8jk5")
 
 [node name="parchment" type="NinePatchRect" parent="readingCover" unique_id=2081024421]
+custom_maximum_size = Vector2(1920, 1080)
 layout_mode = 0
 offset_left = 116.0
 offset_top = 67.0
@@ -367,6 +376,7 @@ patch_margin_right = 196
 patch_margin_bottom = 133
 
 [node name="Label" type="Label" parent="readingCover/parchment" unique_id=1476087774]
+custom_minimum_size = Vector2(100, 100)
 layout_mode = 0
 offset_left = 393.0
 offset_top = 156.0

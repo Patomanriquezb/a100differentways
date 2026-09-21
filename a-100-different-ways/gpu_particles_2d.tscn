@@ -1,13 +1,21 @@
 [gd_scene format=3 uid="uid://b3qice6orl2ch"]
 
-[ext_resource type="Texture2D" uid="uid://dom2rtgme8564" path="res://sprites/100DWParticleEffect.PNG" id="1_2j51h"]
+[ext_resource type="Texture2D" uid="uid://bl146ybc6166c" path="res://sprites/100DWParticleEffect.PNG" id="1_2j51h"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_r2460"]
+particles_animation = true
+particles_anim_h_frames = 3
+particles_anim_v_frames = 1
+particles_anim_loop = false
 
 [sub_resource type="ParticleProcessMaterial" id="ParticleProcessMaterial_r2460"]
 particle_flag_disable_z = true
 direction = Vector3(-1, 0, 0)
 gravity = Vector3(0, -98, 0)
+anim_offset_max = 1.0
 
 [node name="GPUParticles2D" type="GPUParticles2D" unique_id=859330380]
+material = SubResource("CanvasItemMaterial_r2460")
 emitting = false
 amount = 1
 texture = ExtResource("1_2j51h")
