@@ -1,6 +1,6 @@
 extends Control
 var love = 0
-var potions = 0
+##var potions = 0
 var loveToPotionRate = 20
 
 # Load the custom images for the mouse cursor.
@@ -11,6 +11,7 @@ const PARTICLE_SCENE = preload("res://gpu_particles_2d.tscn")
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	$GameMemory._load_game()
 	$loveCounter.text = str(love)
 
 

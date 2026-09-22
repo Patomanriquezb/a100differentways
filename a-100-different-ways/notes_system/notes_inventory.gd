@@ -91,3 +91,26 @@ func _on_left_pressed() -> void:
 func _on_right_pressed() -> void:
 	_next_page()
 	
+func _get_inventory_data() -> Array:
+	var save_data: Array = []
+	for i in all_notes_linear.size():
+		save_data.append({"id": all_notes_linear[i].ID, "state": all_notes_linear[i].obtained, "index": i})
+	return save_data
+	
+func _load_inventory_data(json_data) -> void:
+	##print("Loaded Data: ", json_data)
+	for i in json_data.size():
+		if json_data[i]["state"] == true:
+			var loaded_index: int = json_data[i]["index"]
+			if all_notes_linear[loaded_index].ID == json_data[i]["id"]:
+				all_notes_linear[loaded_index].obtained = json_data[i]["state"]
+			else:
+				var correct_note = _find_note_by_id(json_data[i]["id"])
+				if correct_note != null:
+					correct_note.obtained = json_data[i]["state"]
+		
+func _find_note_by_id(id: int) -> Note:
+	for i in all_notes_linear.size():
+		if all_notes_linear[i].ID == id:
+			return all_notes_linear[i]
+	return null

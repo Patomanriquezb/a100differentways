@@ -29,6 +29,7 @@
 [ext_resource type="PackedScene" uid="uid://b3qice6orl2ch" path="res://gpu_particles_2d.tscn" id="22_r2460"]
 [ext_resource type="Script" uid="uid://b0nhaqca316bm" path="res://notes_reader.gd" id="22_v8jk5"]
 [ext_resource type="LabelSettings" uid="uid://bklhf4vl6xhu4" path="res://textLabel.tres" id="23_x2s2p"]
+[ext_resource type="Script" uid="uid://bmptroock5hkk" path="res://game_memory.gd" id="30_gxnlh"]
 
 [sub_resource type="CompressedTexture2D" id="CompressedTexture2D_sosvr"]
 load_path = "res://.godot/imported/100DWInventoryArrow.PNG-f34f39a189356151ab1eeb5665f2e4e0.ctex"
@@ -404,6 +405,11 @@ theme_override_styles/pressed = ExtResource("14_etlur")
 theme_override_styles/hover = ExtResource("13_cxd00")
 text = "X"
 
+[node name="GameMemory" type="Timer" parent="." unique_id=1364932984]
+wait_time = 10.0
+autostart = true
+script = ExtResource("30_gxnlh")
+
 [connection signal="mouse_entered" from="beaker/pull_5" to="beaker" method="_on_pull_5_mouse_entered"]
 [connection signal="mouse_exited" from="beaker/pull_5" to="beaker" method="_on_pull_5_mouse_exited"]
 [connection signal="pressed" from="beaker/pull_5" to="beaker" method="_on_pull_5_pressed"]
@@ -425,3 +431,4 @@ text = "X"
 [connection signal="mouse_exited" from="Monster" to="." method="_on_monster_mouse_exited"]
 [connection signal="pressed" from="Monster" to="." method="_on_monster_pressed"]
 [connection signal="pressed" from="readingCover/parchment/Button" to="readingCover" method="_on_button_pressed"]
+[connection signal="timeout" from="GameMemory" to="GameMemory" method="_on_timeout"]

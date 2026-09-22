@@ -84,6 +84,7 @@ func _on_pull_1_pressed() -> void:
 		_update_beaker_ui()
 		var pulled_note = _pull_note()
 		pulled_note.obtained = true
+		$"../GameMemory"._save_game()
 		$"../inventory"._load_page()
 		$"../readingCover"._show_note(pulled_note)
 
@@ -96,6 +97,7 @@ func _on_pull_5_pressed() -> void:
 			var pulled_note = _pull_note()
 			$"../readingCover".add_note_to_queue(pulled_note)
 			pulled_note.obtained = true
+		$"../GameMemory"._save_game()
 		$"../inventory"._load_page()
 		$"../readingCover"._show_next_in_queue()
 		
